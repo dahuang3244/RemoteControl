@@ -1,0 +1,3 @@
+D:/编程/项目/RemoteControl/RemoteControl_Client/build/CMakeFiles/RemoteControl_Core.dir
+D:/编程/项目/RemoteControl/RemoteControl_Client/build/CMakeFiles/ALL_BUILD.dir
+D:/编程/项目/RemoteControl/RemoteControl_Client/build/CMakeFiles/ZERO_CHECK.dir

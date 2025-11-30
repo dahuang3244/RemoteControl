@@ -5,11 +5,26 @@
 #include <string>
 #include <vector>
 
+#include <cstring>
 
-using BYTE = unsigned char;
-using DWORD = unsigned long;
+#ifdef _WIN32
+#include <windows.h>
+#include <winsock2.h>
 
-typedef struct File_Info {
+
+#else
+#include <cstdint>
+using BYTE = uint8_t;
+using WORD = uint16_t;
+using DWORD = uint32_t;
+using LONG = int32_t;
+struct POINT {
+  LONG x;
+  LONG y;
+};
+#endif
+
+struct File_Info {
   bool hasNext;
   bool isDir;
   std::string fullPath;

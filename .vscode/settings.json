@@ -80,5 +80,6 @@
         "queue": "cpp",
         "complex": "cpp",
         "*.rh": "cpp"
-    }
+    },
+    "cmake.sourceDirectory": "D:/编程/项目/RemoteControl/RemoteControl_Client"
 }

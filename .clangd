@@ -5,10 +5,10 @@ CompileFlags:
     - --target=x86_64-pc-windows-msvc
     
     # 项目包含路径 (深度优化 - 覆盖所有子目录)
-    # 主项目根目录
+    # Client 项目根目录
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client
     
-    # include 目录及其子目录
+    # Client include 目录及其子目录
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/include
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/include/Infra
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/include/Protocol
@@ -18,18 +18,33 @@ CompileFlags:
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/include/MultiThread
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/include/ui
     
-    # MVC 架构目录
+    # Client MVC 架构目录
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/mvc
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/mvc/model
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/mvc/controller
     
-    # 网络层目录
+    # Client 网络层目录
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/network
     
-    # 源代码目录
+    # Client 源代码目录
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/src
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/src/ui
     - -Id:/编程/项目/RemoteControl/RemoteControl_Client/src/utils
+    
+    # Server 项目根目录
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server
+    
+    # Server include 目录及其子目录
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server/include
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server/include/pch
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server/include/network
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server/include/core
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server/include/utils
+    
+    # Server 源代码目录
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server/src
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server/src/network
+    - -Id:/编程/项目/RemoteControl/RemoteControl_Server/src/core
     
     # Windows 和 MFC 预处理器定义
     - -D_WINDOWS

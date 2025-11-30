@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\编程\项目\RemoteControl\RemoteControl_Client\build\CMakeFiles\d8ce0d9409ed51fa4dbe706e1aec8e93\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{AE5B20D8-923B-3C80-8899-112599AC5F9F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

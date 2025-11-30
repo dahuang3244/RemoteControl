@@ -2,7 +2,7 @@
 // encoding: UTF-8
 #include "MoniterModel.h"
 #include "Interface.h"
-#include "pch.h"
+
 #include <algorithm>
 #include <chrono>
 #include <filesystem>
@@ -14,7 +14,6 @@
 #include <thread>
 #include <wincodec.h>
 #include <wrl.h>
-
 
 #pragma comment(lib, "Windowscodecs.lib")
 
